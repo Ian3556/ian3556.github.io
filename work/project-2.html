@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>[Project title] — Ian</title>
+  <meta name="description" content="[One-sentence summary of this project for search results and link previews.]">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="[YEENY Fashion] — Ian">
+  <meta property="og:description" content="YEENY Fashion is a demo online store for a fictional sustainable fashion label, covering everything from browsing to checkout.">
+  <meta property="og:url" content="https://[YOUR-DOMAIN]/work/project-2.html">
+
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="container">
+    <header class="site-header">
+      <a class="brand" href="../index.html">IAN</a>
+      <nav class="nav" aria-label="Main">
+        <a href="../index.html#work">← PROJECTS</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- Title -->
+      <section class="case-hero">
+        <p class="label">Case study 02 · [E-Commerce]</p>
+        <h1 class="case-title">Building A Complete Luxury Fashion Store</h1>
+        <p class="lead">YEENY Fashion is a demo online store for a fictional sustainable fashion label, covering everything from browsing to checkout. It was my first project built with AI and I took it from idea to live site on my own in about two months.</p>
+        <a class="btn btn-secondary" href="https://yeeny-v2.vercel.app" target="_blank" rel="noopener">View live site ↗</a>
+      </section>
+
+      <!-- Details -->
+      <dl class="meta-grid">
+        <div><dt>Role</dt><dd>[Solo — Designer & Builder]</dd></div>
+        <div><dt>Timeline</dt><dd>[Jan-Mar 2026]</dd></div>
+        <div><dt>Tools</dt><dd>[Next.js|Stripe|Firebase]</dd></div>
+        <div><dt>Outcome</dt><dd>[Live Demo]</dd></div>
+      </dl>
+
+      <figure class="case-figure">
+        <img src="../assets/yeeny/desktop-home.webp" alt="[Desktop Home Page]" width="1600" height="700">
+      </figure>
+
+      <article class="case-body">
+        <section class="case-section">
+          <h2>The problem</h2>
+          <div class="case-content">
+            <p>Selling luxury fashion online is hard. Shoppers can't touch the fabric or try the fit, so the website has to earn their trust on its own. I wanted to find out whether I could build a store that does that from catalogue to payment by myself, using AI as my development partner for the first time.</p>
+          </div>
+        </section>
+
+        <section class="case-section">
+          <h2>My approach</h2>
+          <div class="case-content">
+            <ol class="steps">
+              <li><span class="numeral">1</span><span><strong>[Understand]</strong> — Worked out what a shopper needs before they'll buy: clear products, sizing, delivery and returns.</span></li>
+              <li><span class="numeral">2</span><span><strong>[Decide]</strong> — Kept the store focused, with four ways to shop (New Arrivals, Best Sellers, Latest Collection, Sale) and a support section for the questions that stop people buying. I used Stripe's test mode so the full payment flow could be shown safely, without real charges.</span></li>
+              <li><span class="numeral">3</span><span><strong>[Deliver]</strong> — Built and deployed the site on Next.js and Vercel, with login, a shopping bag and a working test checkout.</span></li>
+            </ol>
+          </div>
+        </section>
+
+        <blockquote class="pull-quote">"A fast, plain page beats a beautiful one that keeps you waiting."</blockquote>
+
+        <section class="case-section">
+          <h2>The result</h2>
+          <div class="case-content">
+            <p>A live store that takes a shopper from browsing to a completed test checkout, covering catalogue, bag, account and payment. It proved that I can take a product from idea to a deployed, working site on my own. Reviewing it afterwards, I found the main weakness: pages were slow to show their content on first load.</p>
+          </div>
+        </section>
+
+        <section class="case-section">
+          <h2>What I learned</h2>
+          <div class="case-content">
+            <p>Speed is part of the experience. I rendered pages on the server for every visit, and content appeared too slowly when someone arrived. Next time I'd build product pages ahead of time and show a lightweight placeholder while anything else loads, so the store feels instant.</p>
+            <p>AI speeds up building, but not deciding. It could write code quickly, but choosing what the store needed and checking that the output was right, was still my job.</p>
+          </div>
+        </section>
+      </article>
+
+      <a class="next-case" href="project-3.html">
+        <span class="label">Next case study</span>
+        <span class="next-title">[Next Project Tittle] <span class="accent" aria-hidden="true">→</span></span>
+      </a>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 Ian</span>
+      <span>Based in Malaysia</span>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ian's Portfolio</title>
+  <meta name="description" content="Ian, a Computer Science student at Sunway University, Malaysia who is fascinated by how businesses operate, how systems are designed and how technology can turn complex challanges into better solutions">
+
+  <!-- Link previews (LinkedIn, WhatsApp, etc.). Replace [YOUR-DOMAIN] once hosted. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ian — Finance, systems and people">
+  <meta property="og:description" content="Computer Science student focused on business analysis, FinTech and AI-assisted automation.">
+  <meta property="og:url" content="https://[YOUR-DOMAIN]/">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<!-- Email card -->
+<div id="email-card" class="email-card" popover role="dialog" aria-labelledby="email-card-title">
+  <p class="label" id="email-card-title">Email me</p>
+  <p class="email-address">cylee3556@example.com</p>
+  <div class="email-actions">
+    <button type="button" class="btn btn-primary" data-copy="you@example.com">Copy email</button>
+    <a class="btn btn-secondary" href="mailto:you@example.com">Open mail app</a>
+  </div>
+  <button type="button" class="email-close" popovertarget="email-card" popovertargetaction="hide" aria-label="Close">&times;</button>
+</div>
+
+<script>
+  document.querySelectorAll('[data-copy]').forEach(function (btn) {
+    btn.addEventListener('click', async function () {
+      var label = btn.textContent;
+      try {
+        await navigator.clipboard.writeText(btn.dataset.copy);
+        btn.textContent = 'Copied ✓';
+      } catch (e) {
+        btn.textContent = 'Select the address to copy';
+      }
+      setTimeout(function () { btn.textContent = label; }, 2000);
+    });
+  });
+</script>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="container">
+    <header class="site-header">
+      <a class="brand" href="index.html">Ian</a>
+      <nav class="nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#now">Now</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- 1. Intro -->
+      <section id="about" class="hero">
+        <p class="label">Portfolio · 2026</p>
+        <h1 class="display">Where finance, systems and people <span class="accent">meet.</span></h1>
+        <p class="lead">I'm Ian, a Computer Science student at Sunway University, Malaysia who is fascinated by how businesses operate, how systems are designed and how technology can turn complex challenges into better solutions.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#work">See selected work</a>
+          <a class="btn btn-secondary" href="#contact">Get in touch</a>
+        </div>
+      </section>
+
+      <!-- 2. Focus -->
+      <section class="focus" aria-label="Focus areas">
+        <div class="focus-item">
+          <span class="numeral" aria-hidden="true">I.</span>
+          <h2 class="h3">Business analysis</h2>
+          <p>Turning messy problems into clear requirements, processes and decisions.</p>
+        </div>
+        <div class="focus-item">
+          <span class="numeral" aria-hidden="true">II.</span>
+          <h2 class="h3">FinTech &amp; Financial Systems</h2>
+          <p>How money moves, how markets behave, and the systems behind both.</p>
+        </div>
+        <div class="focus-item">
+          <span class="numeral" aria-hidden="true">III.</span>
+          <h2 class="h3">Product &amp; Automation</h2>
+          <p>Designing products and AI-assisted workflows that remove busywork.</p>
+        </div>
+      </section>
+
+      <!-- 3. Selected work — each row opens its case study -->
+      <section id="work" class="work">
+        <div class="section-head">
+          <h2 class="section-title">Selected work</h2>
+          <p class="muted">Each Opens Into A Short Case Study</p>
+        </div>
+        <ol class="work-list">
+          <li>
+            <a class="work-row" href="work/project-1.html">
+              <span class="numeral">01</span>
+              <span class="work-main">
+                <span class="work-title">[SkillMAP]</span>
+                <span class="work-summary">A career development platform that helps students and young professionals explore career pathways, identify skill gaps, and discover opportunities</span>
+              </span>
+              <span class="work-meta">[EdTech] · [2026]</span>
+            </a>
+          </li>
+          <li>
+            <a class="work-row" href="work/project-2.html">
+              <span class="numeral">02</span>
+              <span class="work-main">
+                <span class="work-title">[YEENY Fashion]</span>
+                <span class="work-summary">A fashion e-commerce demo that connects collection-led browsing, product selection and a shopping bag.</span>
+              </span>
+              <span class="work-meta">[E-Commerce] · [2026]</span>
+            </a>
+          </li>
+          <li>
+            <a class="work-row" href="work/project-3.html">
+              <span class="numeral">03</span>
+              <span class="work-main">
+                <span class="work-title">[Food Storage Monitoring]</span>
+                <span class="work-summary">Designed a warehouse monitoring workflow to track storage conditions, identify environmental risks, and support food inventory management.</span>
+              </span>
+              <span class="work-meta">[Systems Analysis] · [2026]</span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <!-- 4. Now -->
+      <section id="now" class="now">
+        <h2 class="section-title">Now</h2>
+        <div class="now-grid">
+          <div class="now-item">
+            <p class="label">Studying</p>
+            <p>BSc Computer Science, Sunway University — graduating 2027.</p>
+          </div>
+          <div class="now-item">
+            <p class="label">Learning</p>
+            <p>SQL, financial modelling, requirements engineering.</p>
+          </div>
+          <div class="now-item">
+            <p class="label">Outside work</p>
+            <p>Investing and banking strategy, productivity, picking up new skills.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Contact -->
+      <section id="contact" class="contact">
+        <h2 class="contact-title">Let's talk.</h2>
+        <p class="lead">Open to internships, collaborations and good conversations about finance and technology.</p>
+        <div class="text-links">
+          <button type="button" class="link-button" popovertarget="email-card">Email</button>
+          <a href="https://www.linkedin.com/in/ian-lee-b25315372/" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/Ian3556" rel="noopener" >GitHub</a>
+          <!-- <a href="assets/cv.pdf">CV (PDF)</a> -->
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 Ian</span>
+      <span>Based in Malaysia</span>
+    </footer>
+  </div>
+</body>
+</html>
