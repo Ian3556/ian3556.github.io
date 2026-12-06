@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>[Project title] — Ian</title>
-  <meta name="description" content="[One-sentence summary of this project for search results and link previews.]">
+  <title>Yeeny Fashion — Ian</title>
+  <meta name="description" content="YEENY Fashion is a demo online store for a fictional sustainable fashion label, covering everything from browsing to checkout.">
 
   <meta property="og:type" content="article">
-  <meta property="og:title" content="[Project title] — Ian">
-  <meta property="og:description" content="[One-sentence summary of this project.]">
+  <meta property="og:title" content="Yeeny Fashion — Ian">
+  <meta property="og:description" content="YEENY Fashion is a demo online store for a fictional sustainable fashion label, covering everything from browsing to checkout.">
   <meta property="og:url" content="https://ian3556.github.io/work/project-3.html">
 
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
@@ -22,39 +22,38 @@
 
   <div class="container">
     <header class="site-header">
-      <a class="brand" href="../index.html">Ian</a>
+      <a class="brand" href="../index.html">IAN</a>
       <nav class="nav" aria-label="Main">
-        <a href="../index.html#work">← All work</a>
+        <a href="../index.html#work">← PROJECTS</a>
       </nav>
     </header>
 
     <main id="main">
       <!-- Title -->
       <section class="case-hero">
-        <p class="label">Case study 03 · [Category]</p>
-        <h1 class="case-title">[Project title — phrased as the outcome, e.g. "Cutting X from days to hours"]</h1>
-        <p class="lead">[Two sentences: what this was and why it mattered to the people involved.]</p>
+        <p class="label">Case study 03 · [E-Commerce]</p>
+        <h1 class="case-title">Building A Complete Luxury Fashion Store</h1>
+        <p class="lead">YEENY Fashion is a demo online store for a fictional sustainable fashion label, covering everything from browsing to checkout. It was my first project built with AI and I took it from idea to live site on my own in about two months.</p>
+        <a class="btn btn-secondary" href="https://yeeny-v2.vercel.app" target="_blank" rel="noopener">View live site ↗</a>
       </section>
 
       <!-- Details -->
       <dl class="meta-grid">
-        <div><dt>Role</dt><dd>[Your role]</dd></div>
-        <div><dt>Timeline</dt><dd>[Month–Month Year]</dd></div>
-        <div><dt>Tools</dt><dd>[Tools / methods]</dd></div>
-        <div><dt>Outcome</dt><dd>[Headline result]</dd></div>
+        <div><dt>Role</dt><dd>Solo — Design & Build</dd></div>
+        <div><dt>Timeline</dt><dd>Jan - Mar 2026</dd></div>
+        <div><dt>Tools</dt><dd>Next.js | Stripe | Firebase</dd></div>
+        <div><dt>Outcome</dt><dd>Live Demo</dd></div>
       </dl>
 
-      <!-- Hero image: replace the div with
-           <img src="../assets/images/project-3-hero.jpg" alt="[Describe the image]" width="1600" height="700"> -->
       <figure class="case-figure">
-        <div class="placeholder-media">[Hero image, diagram or screenshot]</div>
+        <img src="../assets/yeeny/desktop-home.webp" alt="[Desktop Home Page]" width="1600" height="700">
       </figure>
 
       <article class="case-body">
         <section class="case-section">
           <h2>The problem</h2>
           <div class="case-content">
-            <p>[Who had the problem, what it cost them, and what made it hard. One short paragraph — a reader should understand the stakes in ten seconds.]</p>
+            <p>Selling luxury fashion online is hard. Shoppers can't touch the fabric or try the fit, so the website has to earn their trust on its own. I wanted to find out whether I could build a store that does that from catalogue to payment by myself, using AI as my development partner for the first time.</p>
           </div>
         </section>
 
@@ -62,37 +61,34 @@
           <h2>My approach</h2>
           <div class="case-content">
             <ol class="steps">
-              <li><span class="numeral">1</span><span><strong>[Understand]</strong> — [how you found out what was really going on]</span></li>
-              <li><span class="numeral">2</span><span><strong>[Decide]</strong> — [the options you weighed and why you chose one]</span></li>
-              <li><span class="numeral">3</span><span><strong>[Deliver]</strong> — [what you built, wrote or changed]</span></li>
+              <li><span class="numeral">1</span><span><strong>[Understand]</strong> — Worked out what a shopper needs before they'll buy: clear products, sizing, delivery and returns.</span></li>
+              <li><span class="numeral">2</span><span><strong>[Decide]</strong> — Kept the store focused, with four ways to shop (New Arrivals, Best Sellers, Latest Collection, Sale) and a support section for the questions that stop people buying. I used Stripe's test mode so the full payment flow could be shown safely, without real charges.</span></li>
+              <li><span class="numeral">3</span><span><strong>[Deliver]</strong> — Built and deployed the site on Next.js and Vercel, with login, a shopping bag and a working test checkout.</span></li>
             </ol>
           </div>
         </section>
 
-        <blockquote class="pull-quote">[The one insight or decision you want a reader to remember.]</blockquote>
+        <blockquote class="pull-quote">"A fast, plain page beats a beautiful one that keeps you waiting."</blockquote>
 
         <section class="case-section">
           <h2>The result</h2>
           <div class="case-content">
-            <div class="metrics">
-              <div class="metric"><span class="metric-value">[Metric]</span><span class="metric-label">[What it measures]</span></div>
-              <div class="metric"><span class="metric-value">[Metric]</span><span class="metric-label">[What it measures]</span></div>
-            </div>
-            <p>[No hard number? Delete the metrics above and describe honestly what changed — what's possible now that wasn't before.]</p>
+            <p>A live store that takes a shopper from browsing to a completed test checkout, covering catalogue, bag, account and payment. It proved that I can take a product from idea to a deployed, working site on my own. Reviewing it afterwards, I found the main weakness: pages were slow to show their content on first load.</p>
           </div>
         </section>
 
         <section class="case-section">
           <h2>What I learned</h2>
           <div class="case-content">
-            <p>[One or two lessons, including what you'd do differently next time.]</p>
+            <p>Speed is part of the experience. I rendered pages on the server for every visit, and content appeared too slowly when someone arrived. Next time I'd build product pages ahead of time and show a lightweight placeholder while anything else loads, so the store feels instant.</p>
+            <p>AI speeds up building, but not deciding. It could write code quickly, but choosing what the store needed and checking that the output was right, was still my job.</p>
           </div>
         </section>
       </article>
 
-      <a class="next-case" href="project-1.html">
+      <a class="next-case" href="project-4.html">
         <span class="label">Next case study</span>
-        <span class="next-title">[Next project title] <span class="accent" aria-hidden="true">→</span></span>
+        <span class="next-title">Food Monitoring System <span class="accent" aria-hidden="true">→</span></span>
       </a>
     </main>
 

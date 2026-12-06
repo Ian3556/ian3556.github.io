@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>[Project title] — Ian</title>
-  <meta name="description" content="[One-sentence summary of this project for search results and link previews.]">
+  <title>QuantOS — Ian</title>
+  <meta name="description" content="QuantOS is an AI-assisted trading research platform built around risk controls, not returns: every idea is tested on historical data first, and nothing trades unless strict rules are met.">
 
   <meta property="og:type" content="article">
-  <meta property="og:title" content="[YEENY Fashion] — Ian">
-  <meta property="og:description" content="YEENY Fashion is a demo online store for a fictional sustainable fashion label, covering everything from browsing to checkout.">
+  <meta property="og:title" content="QuantOS — Ian">
+  <meta property="og:description" content="QuantOS is an AI-assisted trading research platform built around risk controls, not returns: every idea is tested on historical data first, and nothing trades unless strict rules are met.">
   <meta property="og:url" content="https://ian3556.github.io/work/project-2.html">
 
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
@@ -31,29 +31,31 @@
     <main id="main">
       <!-- Title -->
       <section class="case-hero">
-        <p class="label">Case study 02 · [E-Commerce]</p>
-        <h1 class="case-title">Building A Complete Luxury Fashion Store</h1>
-        <p class="lead">YEENY Fashion is a demo online store for a fictional sustainable fashion label, covering everything from browsing to checkout. It was my first project built with AI and I took it from idea to live site on my own in about two months.</p>
-        <a class="btn btn-secondary" href="https://yeeny-v2.vercel.app" target="_blank" rel="noopener">View live site ↗</a>
+        <p class="label">Case study 02 · FinTech</p>
+        <h1 class="case-title">Building a trading system that's allowed to say no</h1>
+        <p class="lead">QuantOS is my personal platform for researching, testing and eventually running systematic trading strategies. I've been building it since September 2026, with AI as my development partner.</p>
       </section>
 
       <!-- Details -->
       <dl class="meta-grid">
-        <div><dt>Role</dt><dd>[Solo — Designer & Builder]</dd></div>
-        <div><dt>Timeline</dt><dd>[Jan-Mar 2026]</dd></div>
-        <div><dt>Tools</dt><dd>[Next.js|Stripe|Firebase]</dd></div>
-        <div><dt>Outcome</dt><dd>[Live Demo]</dd></div>
+        <div><dt>Role</dt><dd>Solo — Design & Build</dd></div>
+        <div><dt>Timeline</dt><dd>Sep 2026 – Present</dd></div>
+        <div><dt>Tools</dt><dd>Python | FastAPI | PostgreSQL</dd></div>
+        <div><dt>Outcome</dt><dd>Historical Research Phases</dd></div>
       </dl>
 
+      <!-- Hero image: replace the div with
+           <img src="../assets/images/quantos-hero.png" alt="[Describe the image]" width="1600" height="700"> -->
       <figure class="case-figure">
-        <img src="../assets/yeeny/desktop-home.webp" alt="[Desktop Home Page]" width="1600" height="700">
+        <div class="placeholder-media">[Hero image, diagram or screenshot]</div>
       </figure>
+    
 
       <article class="case-body">
         <section class="case-section">
           <h2>The problem</h2>
           <div class="case-content">
-            <p>Selling luxury fashion online is hard. Shoppers can't touch the fabric or try the fit, so the website has to earn their trust on its own. I wanted to find out whether I could build a store that does that from catalogue to payment by myself, using AI as my development partner for the first time.</p>
+            <p>Most retail trading decisions are emotional and hard to review afterwards. I wanted a system that tests ideas on historical data first keeping a record of every decision and only acts when strict rules are met, so I own my trading process instead of reacting to the market.</p>
           </div>
         </section>
 
@@ -61,34 +63,34 @@
           <h2>My approach</h2>
           <div class="case-content">
             <ol class="steps">
-              <li><span class="numeral">1</span><span><strong>[Understand]</strong> — Worked out what a shopper needs before they'll buy: clear products, sizing, delivery and returns.</span></li>
-              <li><span class="numeral">2</span><span><strong>[Decide]</strong> — Kept the store focused, with four ways to shop (New Arrivals, Best Sellers, Latest Collection, Sale) and a support section for the questions that stop people buying. I used Stripe's test mode so the full payment flow could be shown safely, without real charges.</span></li>
-              <li><span class="numeral">3</span><span><strong>[Deliver]</strong> — Built and deployed the site on Next.js and Vercel, with login, a shopping bag and a working test checkout.</span></li>
+              <li><span class="numeral">1</span><span><strong>[Understand]</strong> — Broke trading into stages (research, backtesting, evaluation, paper trading, live trading), each with its own pass-or-fail gate.</span></li>
+              <li><span class="numeral">2</span><span><strong>[Decide]</strong> — One non-negotiable rule: the AI can suggest, but it cannot bypass the risk engine. Every mandatory check must pass before any order is placed.</span></li>
+              <li><span class="numeral">3</span><span><strong>[Deliver]</strong> — Built the stages in sequence. The research and backtesting phases are complete and accepted; paper trading is partially built and deliberately held back.</span></li>
             </ol>
           </div>
         </section>
 
-        <blockquote class="pull-quote">"A fast, plain page beats a beautiful one that keeps you waiting."</blockquote>
+        <blockquote class="pull-quote">"A backtest that looks profitable on flawed data is worse than no backtest at all."</blockquote>
 
         <section class="case-section">
           <h2>The result</h2>
           <div class="case-content">
-            <p>A live store that takes a shopper from browsing to a completed test checkout, covering catalogue, bag, account and payment. It proved that I can take a product from idea to a deployed, working site on my own. Reviewing it afterwards, I found the main weakness: pages were slow to show their content on first load.</p>
+            <p>The platform runs end to end on historical data, but I haven't trusted the results yet. I found survivorship bias in my data (it only included companies that still exist today) and no point-in-time sector information. Both can make a strategy look better than it really is. Paper trading stays blocked until those are fixed and live trading isn't authorised. Profitability is unproven, and I'd rather say so than claim otherwise.</p>
           </div>
         </section>
 
         <section class="case-section">
           <h2>What I learned</h2>
           <div class="case-content">
-            <p>Speed is part of the experience. I rendered pages on the server for every visit, and content appeared too slowly when someone arrived. Next time I'd build product pages ahead of time and show a lightweight placeholder while anything else loads, so the store feels instant.</p>
-            <p>AI speeds up building, but not deciding. It could write code quickly, but choosing what the store needed and checking that the output was right, was still my job.</p>
+            <p><strong>[Data quality decides everything]</strong> The hardest problems weren't the code. They were noticing where the data could mislead me.</p>
+            <p><strong>[Controls come before features]</strong> Building the risk gates first made every later stage safer to build.</p>
           </div>
         </section>
       </article>
 
       <a class="next-case" href="project-3.html">
         <span class="label">Next case study</span>
-        <span class="next-title">[Next Project Tittle] <span class="accent" aria-hidden="true">→</span></span>
+        <span class="next-title">YEENY Fashion <span class="accent" aria-hidden="true">→</span></span>
       </a>
     </main>
 
